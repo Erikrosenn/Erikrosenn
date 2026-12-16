@@ -1,6 +1,4 @@
 
-### Security. Engineering. Research.
-
-- Cybersecurity & vulnerability research
-- Distributed systems & automation
-
+### Security
+### Engineering
+### Vulnerability Research
